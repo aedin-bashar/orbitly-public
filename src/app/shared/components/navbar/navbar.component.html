@@ -1,0 +1,24 @@
+<nav class="navbar navbar-expand-md fixed-top">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/">
+      <span class="brand-icon"><i class="fa-solid fa-rocket"></i></span>
+      <span class="brand-text">{{ 'NAV.TITLE' | translate }}</span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      [attr.aria-expanded]="!isCollapsed()"
+      aria-label="Toggle navigation"
+      (click)="toggleNav()">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="collapse navbar-collapse" [class.show]="!isCollapsed()">
+      <div class="ms-auto d-flex align-items-center gap-3 nav-actions">
+        <app-language-switcher />
+        <app-theme-toggle />
+      </div>
+    </div>
+  </div>
+</nav>

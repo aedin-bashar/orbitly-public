@@ -1,0 +1,12 @@
+<button
+  class="btn btn-sm border-0 theme-toggle-btn"
+  (click)="toggle()"
+  [attr.aria-label]="theme() === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'"
+  type="button">
+  <i class="fa-solid"
+     [class.fa-moon]="theme() === 'light'"
+     [class.fa-sun]="theme() === 'dark'"
+     [class.icon-moon]="theme() === 'light'"
+     [class.icon-sun]="theme() === 'dark'"></i>
+  <span class="toggle-label">{{ (theme() === 'dark' ? 'THEME.LIGHT_MODE' : 'THEME.DARK_MODE') | translate }}</span>
+</button>

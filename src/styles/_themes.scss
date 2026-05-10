@@ -1,0 +1,43 @@
+[data-theme="dark"] {
+  .navbar {
+    background: rgba(5, 10, 24, 0.8);
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .card {
+    background: var(--bg-surface);
+    border-color: var(--border-color);
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+    border: none;
+    color: #fff;
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));
+  }
+}
+
+[data-theme="light"] {
+  .navbar {
+    background: rgba(240, 244, 255, 0.85);
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .card {
+    background: #fff;
+    border-color: var(--border-color);
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+    border: none;
+    color: #fff;
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));
+  }
+}

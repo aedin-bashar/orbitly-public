@@ -1,0 +1,14 @@
+<div class="lang-flags" role="group" aria-label="Language selector">
+  @for (locale of locales; track locale.code) {
+    <button
+      class="flag-btn"
+      [class.active]="locale.code === currentLocale()"
+      type="button"
+      [attr.aria-label]="locale.label"
+      [attr.aria-pressed]="locale.code === currentLocale()"
+      (click)="selectLocale(locale.code)">
+      <span class="fi" [class]="'fi fi-' + locale.flag"></span>
+      <span class="lang-code">{{ locale.label }}</span>
+    </button>
+  }
+</div>

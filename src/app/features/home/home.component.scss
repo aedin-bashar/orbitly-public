@@ -1,0 +1,163 @@
+.home-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 7rem 2rem 2rem; /* increase top padding so main content sits visually centered under the fixed navbar */
+  overflow: hidden;
+}
+
+// Starfield animation (CSS only)
+.starfield {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 200%;
+    background: transparent;
+  }
+}
+
+.stars-sm {
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1px 1px at 80px 120px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 150px 50px, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1px 1px at 250px 200px, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1px 1px at 350px 80px, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1px 1px at 450px 280px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 100px 300px, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1px 1px at 500px 150px, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1px 1px at 600px 250px, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1px 1px at 700px 100px, rgba(255, 255, 255, 0.6), transparent);
+  background-size: 800px 400px;
+  animation: drift 60s linear infinite;
+}
+
+.stars-md {
+  background-image:
+    radial-gradient(1.5px 1.5px at 120px 180px, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(1.5px 1.5px at 320px 60px, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1.5px 1.5px at 520px 320px, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1.5px 1.5px at 200px 250px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1.5px 1.5px at 680px 180px, rgba(255, 255, 255, 0.9), transparent);
+  background-size: 800px 400px;
+  animation: drift 90s linear infinite;
+}
+
+.stars-lg {
+  background-image:
+    radial-gradient(2px 2px at 300px 150px, rgba(255, 255, 255, 1), transparent),
+    radial-gradient(2px 2px at 600px 300px, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(2px 2px at 100px 350px, rgba(255, 255, 255, 1), transparent);
+  background-size: 800px 400px;
+  animation: drift 120s linear infinite, twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+
+@keyframes twinkle {
+  from { opacity: 0.5; }
+  to { opacity: 1; }
+}
+
+// Content
+.home-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  width: 100%;
+}
+
+.logo-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.05em;
+}
+
+.rocket-icon {
+  -webkit-text-fill-color: var(--accent-blue);
+  margin-right: 0.5rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.tagline {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin-bottom: 2.5rem;
+}
+
+.dob-form {
+  width: 100%;
+}
+
+.input-group-custom {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+
+  @media (min-width: 576px) {
+    flex-direction: row;
+  }
+}
+
+.date-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.submit-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+
+  &:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(96, 165, 250, 0.4);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+  }
+}

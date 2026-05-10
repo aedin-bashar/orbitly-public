@@ -1,0 +1,74 @@
+<main class="results-container">
+  <div class="container py-4">
+    <!-- Stats Summary -->
+    @if (totalDays() > 0) {
+      <section class="earth-summary mb-5">
+        <header class="text-center mb-4">
+          <h1 class="results-title">{{ 'RESULTS.TITLE' | translate }}</h1>
+        </header>
+
+        <article class="summary-card">
+          <div class="age-summary text-center">
+            <div class="age-value">{{ earthAge() }}</div>
+            <div class="age-unit">{{ 'RESULTS.EARTH_YEARS' | translate }}</div>
+            <div class="age-born">({{ formattedDob() ? formattedDob() : 'Born on yyyy-mm-dd' }})</div>
+          </div>
+
+          <div class="row g-3 mt-2">
+            <div class="col-6 col-md-3">
+              <div class="stat-box">
+                <i class="fa-solid fa-calendar-days stat-icon"></i>
+                <span class="stat-number">{{ totalDays() | formatNumber }}</span>
+                <span class="stat-text">{{ 'RESULTS.TOTAL_DAYS' | translate }}</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="stat-box">
+                <i class="fa-solid fa-heart-pulse stat-icon"></i>
+                <span class="stat-number">{{ heartbeats() | formatNumber }}</span>
+                <span class="stat-text">{{ 'RESULTS.HEARTBEATS' | translate }}</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="stat-box">
+                <i class="fa-solid fa-moon stat-icon"></i>
+                <span class="stat-number">{{ lunarCycles() | formatNumber }}</span>
+                <span class="stat-text">{{ 'RESULTS.LUNAR_CYCLES' | translate }}</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="stat-box">
+                <i class="fa-solid fa-star stat-icon"></i>
+                <span class="stat-number zodiac">{{ zodiacSign() | translate }}</span>
+                <span class="stat-text">{{ 'RESULTS.ZODIAC' | translate }}</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    }
+
+    <!-- Planet Cards Grid -->
+    <section class="planets-grid">
+      <div class="row g-4">
+        @for (result of otherResults(); track result.planet.id; let i = $index) {
+          <div class="col-12 col-md-3 col-lg-3 planet-col" [style.animation-delay]="(i * 0.08) + 's'">
+            <app-planet-card [result]="result" />
+          </div>
+        }
+      </div>
+    </section>
+
+    <!-- Actions -->
+    <section class="actions text-center mt-5 mb-4">
+      <button class="btn btn-primary me-3" (click)="copyUrl()">
+        <i class="fa-solid fa-share-nodes me-2"></i>
+        {{ copied() ? ('RESULTS.COPIED' | translate) : ('RESULTS.SHARE' | translate) }}
+      </button>
+      <a routerLink="/" class="btn btn-outline-secondary">
+        <i class="fa-solid fa-arrow-left me-2"></i>
+        {{ 'RESULTS.TRY_ANOTHER' | translate }}
+      </a>
+    </section>
+  </div>
+</main>

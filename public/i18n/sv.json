@@ -1,0 +1,77 @@
+{
+  "NAV": {
+    "TITLE": "Orbitly"
+  },
+  "HOME": {
+    "TITLE": "Orbitly",
+    "TAGLINE": "Hur gammal är du i hela solsystemet?",
+    "SUBMIT": "Upptäck din Orbitly",
+    "DATE_LABEL": "Ange ditt födelsedatum"
+  },
+  "RESULTS": {
+    "TITLE": "Din kosmiska ålder",
+    "EARTH_YEARS": "jordår gammal",
+    "TOTAL_DAYS": "dagar levt",
+    "HEARTBEATS": "hjärtslag",
+    "LUNAR_CYCLES": "måncykler",
+    "ZODIAC": "stjärntecken",
+    "YEARS": "år",
+    "DAYS": "dagar",
+    "AND": "och",
+    "ORBITAL_PERIOD": "omloppsperiod",
+    "NEXT_BIRTHDAY": "nästa födelsedag",
+    "SHARE": "Dela resultat",
+    "COPIED": "Länk kopierad!",
+    "TRY_ANOTHER": "Prova ett annat datum"
+  },
+  "PLANET": {
+    "MERCURY": "Merkurius",
+    "VENUS": "Venus",
+    "EARTH": "Jorden",
+    "MARS": "Mars",
+    "JUPITER": "Jupiter",
+    "SATURN": "Saturnus",
+    "URANUS": "Uranus",
+    "NEPTUNE": "Neptunus",
+    "MOON": "Månen",
+    "PLUTO": "Pluto"
+  },
+  "FUN_FACT": {
+    "MERCURY": "En dag på Merkurius varar ungefär 58,6 jorddygn, och ett år varar ungefär 88 jorddygn.",
+    "VENUS": "En dag på Venus varar ungefär 243 jorddygn, och ett år varar ungefär 224,7 jorddygn.",
+    "EARTH": "En dag på jorden varar 24 timmar, och ett år varar ungefär 365,25 dagar.",
+    "MARS": "En dag på Mars varar ungefär 24 timmar och 37 minuter, och ett år varar ungefär 686,97 jorddygn.",
+    "JUPITER": "En dag på Jupiter varar ungefär 9 timmar och 56 minuter, och ett år varar ungefär 4 332,59 jorddygn.",
+    "SATURN": "En dag på Saturnus varar ungefär 10 timmar och 33 minuter, och ett år varar ungefär 10 759,22 jorddygn.",
+    "URANUS": "En dag på Uranus varar ungefär 17 timmar och 14 minuter, och ett år varar ungefär 30 688,5 jorddygn.",
+    "NEPTUNE": "En dag på Neptunus varar ungefär 16 timmar och 6 minuter, och ett år varar ungefär 60 182 jorddygn.",
+    "MOON": "Månens dag-och-natt-cykel varar ungefär 29,5 jorddygn.",
+    "PLUTO": "En dag på Pluto varar ungefär 6,4 jorddygn, och ett år varar ungefär 90 560 jorddygn."
+  },
+  "ZODIAC": {
+    "ARIES": "Väduren ♈",
+    "TAURUS": "Oxen ♉",
+    "GEMINI": "Tvillingarna ♊",
+    "CANCER": "Kräftan ♋",
+    "LEO": "Lejonet ♌",
+    "VIRGO": "Jungfrun ♍",
+    "LIBRA": "Vågen ♎",
+    "SCORPIO": "Skorpionen ♏",
+    "SAGITTARIUS": "Skytten ♐",
+    "CAPRICORN": "Stenbocken ♑",
+    "AQUARIUS": "Vattumannen ♒",
+    "PISCES": "Fiskarna ♓"
+  },
+  "NOT_FOUND": {
+    "TITLE": "Vilse i rymden",
+    "MESSAGE": "Den här sidan har drivit bortom solsystemet.",
+    "GO_HOME": "Tillbaka till Jorden"
+  },
+  "THEME": {
+    "DARK_MODE": "Mörkt läge",
+    "LIGHT_MODE": "Ljust läge"
+  },
+  "FOOTER": {
+    "COPYRIGHT": "© 2026 Bashar Aedin. Alla rättigheter förbehållna."
+  }
+}

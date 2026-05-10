@@ -1,0 +1,15 @@
+<div class="orbitly-calendar" [class.rtl]="isRtl()">
+  <p-datepicker
+    [(ngModel)]="selectedDate"
+    [maxDate]="maxDate()"
+    dateFormat="yy-mm-dd"
+    [showIcon]="true"
+    iconDisplay="input"
+    [touchUI]="isMobile()"
+    [readonlyInput]="true"
+    [placeholder]="placeholder()"
+    appendTo="body"
+    (onSelect)="onDateSelect($event)"
+    styleClass="orbitly-datepicker"
+  />
+</div>

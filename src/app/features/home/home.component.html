@@ -1,0 +1,36 @@
+<main class="home-container">
+  <div class="starfield">
+    <div class="stars stars-sm"></div>
+    <div class="stars stars-md"></div>
+    <div class="stars stars-lg"></div>
+  </div>
+
+  <section class="home-content text-center">
+    <header>
+      <h1 class="logo-title">
+        <i class="fa-solid fa-rocket rocket-icon"></i>
+        {{ 'HOME.TITLE' | translate }}
+      </h1>
+      <p class="tagline">{{ 'HOME.TAGLINE' | translate }}</p>
+    </header>
+
+    <form class="dob-form" (submit)="$event.preventDefault(); onSubmit()">
+      <label for="dob-input" class="form-label visually-hidden">
+        {{ 'HOME.DATE_LABEL' | translate }}
+      </label>
+      <div class="input-group-custom">
+        <div class="date-wrapper">
+          <app-calendar
+            [maxDate]="maxDate"
+            [placeholder]="('HOME.DATE_LABEL' | translate)"
+            (dateSelect)="onDateSelected($event)"
+          />
+        </div>
+        <button type="submit" class="btn btn-primary submit-btn" [disabled]="!dob()">
+          <i class="fa-solid fa-meteor me-2"></i>
+          {{ 'HOME.SUBMIT' | translate }}
+        </button>
+      </div>
+    </form>
+  </section>
+</main>

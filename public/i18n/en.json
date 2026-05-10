@@ -1,0 +1,77 @@
+{
+  "NAV": {
+    "TITLE": "Orbitly"
+  },
+  "HOME": {
+    "TITLE": "Orbitly",
+    "TAGLINE": "How old are you across the solar system?",
+    "SUBMIT": "Discover Your Orbitly",
+    "DATE_LABEL": "Enter your date of birth"
+  },
+  "RESULTS": {
+    "TITLE": "Your Cosmic Age",
+    "EARTH_YEARS": "Earth Years Old",
+    "TOTAL_DAYS": "Days Lived",
+    "HEARTBEATS": "Heartbeats",
+    "LUNAR_CYCLES": "Lunar Cycles",
+    "ZODIAC": "Zodiac Sign",
+    "YEARS": "years",
+    "DAYS": "days",
+    "AND": "and",
+    "ORBITAL_PERIOD": "Orbital Period",
+    "NEXT_BIRTHDAY": "Next Birthday",
+    "SHARE": "Share Results",
+    "COPIED": "Link Copied!",
+    "TRY_ANOTHER": "Try Another Date"
+  },
+  "PLANET": {
+    "MERCURY": "Mercury",
+    "VENUS": "Venus",
+    "EARTH": "Earth",
+    "MARS": "Mars",
+    "JUPITER": "Jupiter",
+    "SATURN": "Saturn",
+    "URANUS": "Uranus",
+    "NEPTUNE": "Neptune",
+    "MOON": "Moon",
+    "PLUTO": "Pluto"
+  },
+  "FUN_FACT": {
+    "MERCURY": "A day on Mercury lasts about 58.6 Earth days, and a year lasts about 88 Earth days.",
+    "VENUS": "A day on Venus lasts about 243 Earth days, and a year lasts about 224.7 Earth days.",
+    "EARTH": "A day on Earth lasts 24 hours, and a year lasts about 365.25 days.",
+    "MARS": "A day on Mars lasts about 24 hours and 37 minutes, and a year lasts about 686.97 Earth days.",
+    "JUPITER": "A day on Jupiter lasts about 9 hours and 56 minutes, and a year lasts about 4,332.59 Earth days.",
+    "SATURN": "A day on Saturn lasts about 10 hours and 33 minutes, and a year lasts about 10,759.22 Earth days.",
+    "URANUS": "A day on Uranus lasts about 17 hours and 14 minutes, and a year lasts about 30,688.5 Earth days.",
+    "NEPTUNE": "A day on Neptune lasts about 16 hours and 6 minutes, and a year lasts about 60,182 Earth days.",
+    "MOON": "The Moon’s day-night cycle lasts about 29.5 Earth days.",
+    "PLUTO": "A day on Pluto lasts about 6.4 Earth days, and a year lasts about 90,560 Earth days."
+  },
+  "ZODIAC": {
+    "ARIES": "Aries ♈",
+    "TAURUS": "Taurus ♉",
+    "GEMINI": "Gemini ♊",
+    "CANCER": "Cancer ♋",
+    "LEO": "Leo ♌",
+    "VIRGO": "Virgo ♍",
+    "LIBRA": "Libra ♎",
+    "SCORPIO": "Scorpio ♏",
+    "SAGITTARIUS": "Sagittarius ♐",
+    "CAPRICORN": "Capricorn ♑",
+    "AQUARIUS": "Aquarius ♒",
+    "PISCES": "Pisces ♓"
+  },
+  "NOT_FOUND": {
+    "TITLE": "Lost in Space",
+    "MESSAGE": "This page has drifted beyond the solar system.",
+    "GO_HOME": "Back to Earth"
+  },
+  "THEME": {
+    "DARK_MODE": "Dark Mode",
+    "LIGHT_MODE": "Light Mode"
+  },
+  "FOOTER": {
+    "COPYRIGHT": "© 2026 Bashar Aedin. All rights reserved."
+  }
+}

@@ -1,0 +1,238 @@
+// Orbitly Calendar – theme-aware styles for PrimeNG DatePicker
+// Uses the app's CSS custom properties (--bg-surface, --accent-blue, etc.)
+
+.orbitly-calendar {
+  width: 100%;
+
+  &.rtl {
+    direction: rtl;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// PrimeNG DatePicker overrides (appended to body, so we use :host + global)
+// ---------------------------------------------------------------------------
+
+:host ::ng-deep .orbitly-datepicker {
+  width: 100%;
+
+  // Input field
+  .p-datepicker-input {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 0.75rem 2.5rem 0.75rem 1rem;
+    border-radius: 0.75rem;
+    font-size: 1rem;
+    font-family: var(--font-body);
+    transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
+    width: 100%;
+
+    &::placeholder {
+      color: var(--text-muted);
+    }
+
+    &:focus,
+    &:enabled:focus {
+      outline: none;
+      border-color: var(--accent-blue);
+      box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+    }
+  }
+
+  // Icon inside input
+  .p-datepicker-input-icon-container {
+    color: var(--text-muted);
+    right: 0.75rem;
+
+    &:hover {
+      color: var(--text-primary);
+    }
+  }
+}
+
+// RTL adjustments: swap input padding and move icon to left
+:host ::ng-deep .orbitly-calendar.rtl .orbitly-datepicker {
+  .p-datepicker-input {
+    /* swap left/right padding so text doesn't overlap icon in RTL */
+    padding: 0.75rem 1rem 0.75rem 2.5rem;
+    text-align: right;
+  }
+
+  .p-datepicker-input-icon-container {
+    left: 0.75rem;
+    right: auto;
+  }
+}
+
+// Popup panel (appended to body, cannot use :host)
+:host ::ng-deep .p-datepicker-panel,
+::ng-deep .p-datepicker-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  font-family: var(--font-body);
+  overflow: hidden;
+}
+
+// ---- Header (month / year navigation) ----
+
+::ng-deep .p-datepicker-header {
+  background: transparent;
+  border-bottom: 1px solid var(--border-color);
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .p-datepicker-title {
+    display: flex;
+    gap: 0.5rem;
+
+    button,
+    .p-datepicker-select-month,
+    .p-datepicker-select-year {
+      color: var(--text-primary);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 0.95rem;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+
+      &:hover {
+        color: var(--accent-blue);
+      }
+    }
+  }
+
+  .p-datepicker-prev-button,
+  .p-datepicker-next-button {
+    color: var(--text-muted);
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background var(--transition-speed), color var(--transition-speed);
+
+    &:hover {
+      background: rgba(96, 165, 250, 0.15);
+      color: var(--accent-blue);
+    }
+  }
+}
+
+// ---- Day grid ----
+
+::ng-deep .p-datepicker-day-view {
+  padding: 0.5rem;
+}
+
+::ng-deep .p-datepicker-weekday-cell {
+  padding: 0.25rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+::ng-deep .p-datepicker-day-cell {
+  padding: 0.15rem;
+}
+
+::ng-deep .p-datepicker-day {
+  width: 2.25rem;
+  height: 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background var(--transition-speed), color var(--transition-speed);
+  border: none;
+  background: transparent;
+
+  &:hover:not(.p-datepicker-day-selected):not(.p-disabled) {
+    background: rgba(96, 165, 250, 0.15);
+    color: var(--accent-blue);
+  }
+
+  &.p-datepicker-day-selected {
+    background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+    color: #fff;
+    font-weight: 600;
+  }
+
+  &.p-datepicker-today:not(.p-datepicker-day-selected) {
+    border: 1px solid var(--accent-blue);
+    color: var(--accent-blue);
+    font-weight: 600;
+  }
+
+  &.p-disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+}
+
+// ---- Month / Year picker views ----
+
+::ng-deep .p-datepicker-month-view,
+::ng-deep .p-datepicker-year-view {
+  padding: 0.75rem;
+
+  .p-datepicker-month,
+  .p-datepicker-year {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    color: var(--text-primary);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: background var(--transition-speed), color var(--transition-speed);
+
+    &:hover {
+      background: rgba(96, 165, 250, 0.15);
+      color: var(--accent-blue);
+    }
+
+    &.p-datepicker-month-selected,
+    &.p-datepicker-year-selected {
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+      color: #fff;
+    }
+  }
+}
+
+// ---- Touch UI (fullscreen overlay for mobile) ----
+
+::ng-deep .p-datepicker-mask {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+}
+
+::ng-deep .p-datepicker-touch-ui .p-datepicker-panel {
+  min-width: 0;
+  width: 92vw;
+  max-width: 400px;
+}
+
+// ---- Responsive tweaks ----
+
+@media (max-width: 575px) {
+  ::ng-deep .p-datepicker-day {
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.85rem;
+  }
+}

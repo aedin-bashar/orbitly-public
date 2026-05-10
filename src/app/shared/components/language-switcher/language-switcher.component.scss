@@ -1,0 +1,48 @@
+.lang-flags {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.flag-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 0.4rem;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: opacity var(--transition-speed), border-color var(--transition-speed), background var(--transition-speed);
+
+  .fi {
+    font-size: 1rem;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(0,0,0,0.15);
+  }
+
+  &:hover {
+    opacity: 0.85;
+    background: var(--bg-surface);
+  }
+
+  &.active {
+    opacity: 1;
+    border-color: var(--accent-blue);
+    background: var(--bg-surface);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent-blue);
+    outline-offset: 2px;
+  }
+}
+
+.lang-code {
+  font-family: var(--font-heading);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--text-primary);
+}
